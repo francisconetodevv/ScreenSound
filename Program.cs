@@ -1,0 +1,1 @@
+﻿Console.WriteLine("*********** INICIALIZANDO O SISTEMA ScreenSound ***********");
