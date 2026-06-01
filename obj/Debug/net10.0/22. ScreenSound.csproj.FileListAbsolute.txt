@@ -1,0 +1,15 @@
+/home/francisco/Francisco/Dev/C-Sharp/22. ScreenSound/bin/Debug/net10.0/22. ScreenSound
+/home/francisco/Francisco/Dev/C-Sharp/22. ScreenSound/bin/Debug/net10.0/22. ScreenSound.deps.json
+/home/francisco/Francisco/Dev/C-Sharp/22. ScreenSound/bin/Debug/net10.0/22. ScreenSound.runtimeconfig.json
+/home/francisco/Francisco/Dev/C-Sharp/22. ScreenSound/bin/Debug/net10.0/22. ScreenSound.dll
+/home/francisco/Francisco/Dev/C-Sharp/22. ScreenSound/bin/Debug/net10.0/22. ScreenSound.pdb
+/home/francisco/Francisco/Dev/C-Sharp/22. ScreenSound/obj/Debug/net10.0/22. ScreenSound.GeneratedMSBuildEditorConfig.editorconfig
+/home/francisco/Francisco/Dev/C-Sharp/22. ScreenSound/obj/Debug/net10.0/22. ScreenSound.AssemblyInfoInputs.cache
+/home/francisco/Francisco/Dev/C-Sharp/22. ScreenSound/obj/Debug/net10.0/22. ScreenSound.AssemblyInfo.cs
+/home/francisco/Francisco/Dev/C-Sharp/22. ScreenSound/obj/Debug/net10.0/22. ScreenSound.csproj.CoreCompileInputs.cache
+/home/francisco/Francisco/Dev/C-Sharp/22. ScreenSound/obj/Debug/net10.0/22. ScreenSound.sourcelink.json
+/home/francisco/Francisco/Dev/C-Sharp/22. ScreenSound/obj/Debug/net10.0/22. ScreenSound.dll
+/home/francisco/Francisco/Dev/C-Sharp/22. ScreenSound/obj/Debug/net10.0/refint/22. ScreenSound.dll
+/home/francisco/Francisco/Dev/C-Sharp/22. ScreenSound/obj/Debug/net10.0/22. ScreenSound.pdb
+/home/francisco/Francisco/Dev/C-Sharp/22. ScreenSound/obj/Debug/net10.0/22. ScreenSound.genruntimeconfig.cache
+/home/francisco/Francisco/Dev/C-Sharp/22. ScreenSound/obj/Debug/net10.0/ref/22. ScreenSound.dll
